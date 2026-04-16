@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>420ZombieLand |  Dashboard</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo">420ZL</div>
+    <div class="side-card"><span class="status-dot"></span> ONLINE</div>
+    <div class="side-card"><strong>Players</strong><div>20</div></div>
+    <div class="side-card"><strong>Region</strong><div>US WEST</div></div>
+    <a href="https://discord.gg/BrgaNxYnbn" target="_blank" class="side-discord">Join Discord</a>
+  </aside>
+  <main class="main">
+    <header class="hero">
+      <div>
+        <h1 id="serverName"></h1>
+        <p id="tagline"></p>
+      </div>
+      <button id="copyBtn" class="btn secondary">Copy IP</button>
+    </header>
+    <section class="stats" id="statsGrid"></section>
+    <section class="panels">
+      <section class="panel"><h2>Server Status</h2><div id="statusGrid" class="mini-grid"></div></section>
+      <section class="panel"><h2>Discord</h2><iframe id="discordWidget"></iframe></section>
+      <section class="panel"><h2>Installed Mods</h2><div id="modGrid" class="mini-grid"></div></section>
+      <section class="panel"><h2>Rules</h2><div id="rulesGrid" class="mini-grid"></div></section>
+    </section>
+  </main>
+</div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
